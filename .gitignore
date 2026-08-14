@@ -1,0 +1,24 @@
+# Generated training data (rebuilt from DataRelease)
+data/
+
+# Training checkpoints / merged weights
+checkpoints/
+merged_model/
+*.safetensors
+*.gguf
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Kaggle / Jupyter
+.kaggle/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.token
